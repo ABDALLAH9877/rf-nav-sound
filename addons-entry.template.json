@@ -1,0 +1,14 @@
+{
+  "id": "navsound",
+  "name": "Navigation Sound",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/YOUR_USER/rf-nav-sound",
+  "files": {
+    "x64": {
+      "url": "https://github.com/YOUR_USER/rf-nav-sound/releases/download/v0.1.0/rf-nav-sound-x64.exe",
+      "sha256": "FILL_FROM_checksums.txt",
+      "size": 0
+    }
+  }
+}
