@@ -6,9 +6,9 @@
   "source": "https://github.com/YOUR_USER/rf-nav-sound",
   "files": {
     "x64": {
-      "url": "https://github.com/YOUR_USER/rf-nav-sound/releases/download/v0.1.0/rf-nav-sound-x64.exe",
-      "sha256": "FILL_FROM_checksums.txt",
-      "size": 0
+      "url": "https://github.com/ABDALLAH9877/rf-nav-sound/releases/download/v0.1.0/rf-nav-sound-x64.exe",
+      "sha256": "ce3d23223d83a0347eb260c96ef83c75d9de350532cc37e1e15078f80bbc1408",
+      "size": 142848
     }
   }
 }
